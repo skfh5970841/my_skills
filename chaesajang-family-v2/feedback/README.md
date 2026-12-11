@@ -43,6 +43,7 @@ feedback/
 | FB-006 | 뻔한 현대 착지 (휴대폰 진동) | chaesajang-style | 2026-12-11 | SKILL.md 완성 점검 4번 | [FB-006](./completed/FB-006_뻔한_현대_착지.md) |
 | FB-007 | advisor·youtube-scripter에 FB-004~006 이식 | advisor, youtube-scripter | 2026-12-11 | mode_write.md 점검 1·3·4번, youtube SKILL.md 점검 2·6번 | [FB-007](./completed/FB-007_advisor_youtube_이식.md) |
 | FB-008 | 확신 명제의 결론 상투구화 | core (style, advisor, dialogue, youtube-scripter) | 2026-12-11 | persona_core.md 4절 | [FB-008](./completed/FB-008_확신_명제_상투구.md) |
+| FB-009 | dialogue 억지 분야 연결 (기각, 기존 유지) | chaesajang-dialogue | 2026-12-11 | 변경 없음 | [FB-009](./completed/FB-009_dialogue_억지_연결_기각.md) |
 
 ---
 
@@ -58,4 +59,4 @@ feedback/
 - **관찰 중**: 친구 글에서 우주 팽창 비유가 2회 연속 등장했다(FB-005 후보 3, FB-006). 반복되면 별도 후보로 다룰 것.
 - **FB-007**: style 점검을 고칠 때는 advisor mode_write.md(정본 동기화 대상)와 youtube-scripter 점검도 함께 확인한다. dialogue는 시선 블록을 쓰지 않고 실질 앵커 규칙이 있어 같은 증상이 없었다.
 - **FB-008**: "세계는 나에게 드러난 세계다"류 결론은 persona_core.md 4절에서 다뤘다(명제 문장 3/5 → 0/10).
-- **후속 과제**: youtube-scripter 7막 뼈대가 주제와 무관하게 고정된다. 친구 글의 '그 친구 앞의 나를 잃는다' 결론이 FB-008 이후에도 1/2로 남았다. dialogue 26단 2회차에 칸트가 등장했다(dialogue에는 FB-004 점검이 없다). youtube 현실 연결의 엘리베이터 소리(2회)는 3회차에서 반복되지 않았다.
+- **후속 과제**: youtube-scripter 7막 뼈대가 주제와 무관하게 고정된다. 친구 글의 '그 친구 앞의 나를 잃는다' 결론이 FB-008 이후에도 1/2로 남았다. dialogue 26단 2회차에 칸트가 등장했으나, FB-009 비교에서 기준 빈도가 1/5로 낮아 점검 추가는 기각했다(실사용에서 반복되면 표본을 늘려 재검토). youtube 현실 연결의 엘리베이터 소리(2회)는 3회차에서 반복되지 않았다.
