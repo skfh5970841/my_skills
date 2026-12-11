@@ -41,6 +41,7 @@ feedback/
 | FB-004 | 억지 분야 횡단 (철학자 소환 강제) | chaesajang-style | 2026-12-11 | SKILL.md 완성 점검 3번 | [FB-004](./completed/FB-004_억지_분야_횡단.md) |
 | FB-005 | 수렴 선언 반복 | chaesajang-style | 2026-12-11 | SKILL.md 완성 점검 1번 | [FB-005](./completed/FB-005_수렴_선언_반복.md) |
 | FB-006 | 뻔한 현대 착지 (휴대폰 진동) | chaesajang-style | 2026-12-11 | SKILL.md 완성 점검 4번 | [FB-006](./completed/FB-006_뻔한_현대_착지.md) |
+| FB-007 | advisor·youtube-scripter에 FB-004~006 이식 | advisor, youtube-scripter | 2026-12-11 | mode_write.md 점검 1·3·4번, youtube SKILL.md 점검 2·6번 | [FB-007](./completed/FB-007_advisor_youtube_이식.md) |
 
 ---
 
@@ -54,3 +55,5 @@ feedback/
 - **FB-004 → FB-005**: FB-004 이후 남은 수렴 선언 반복은 FB-005에서 AP-11(결론 조기 소모)을 완성 점검 1번에 연결해 다뤘다. 점검 항목이 예시 문장을 인용하면 그 문장이 출력에 그대로 옮겨질 수 있다(FB-005 후보 2).
 - **FB-006**: 휴대폰 진동식 현대 착지는 완성 점검 4번에서 다뤘다. 원인으로 추정되는 공통 코어 template_core.md의 '확장 후 착지' 예시(휴대폰으로 시작)는 그대로 두었다.
 - **관찰 중**: 친구 글에서 우주 팽창 비유가 2회 연속 등장했다(FB-005 후보 3, FB-006). 반복되면 별도 후보로 다룰 것.
+- **FB-007**: style 점검을 고칠 때는 advisor mode_write.md(정본 동기화 대상)와 youtube-scripter 점검도 함께 확인한다. dialogue는 시선 블록을 쓰지 않고 실질 앵커 규칙이 있어 같은 증상이 없었다.
+- **후속 과제**: youtube-scripter 7막 뼈대가 주제와 무관하게 고정된다. 전 스킬 공통으로 persona_core.md의 "세계는 나에게 드러난 세계다"류 문장이 결론에 반복된다(25편 중 16편). 후자는 공통 코어 변경이므로 공유 스킬 전체를 확인할 것.
