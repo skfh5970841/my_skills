@@ -53,6 +53,7 @@ feedback/
 | FB-016 | 글쓰기 선생님 진정성·퇴고 (변경 없음) | write-teacher | 2026-12-24 | 변경 없음 | [FB-016](./completed/FB-016_write-teacher_변경_없음.md) |
 | FB-017 | 자막을 근거로 쓰는 절차 | family-optimizer | 2026-12-24 | references/transcript-evidence.md | [FB-017](./completed/FB-017_optimizer_자막_근거_절차.md) |
 | FB-018 | 통합 회귀에서 찾은 옮겨 적기 ("안 읽어도 괜찮아") | core (style, advisor, dialogue, youtube-scripter) | 2026-12-24 | persona_core.md 6절 | [FB-018](./completed/FB-018_통합_회귀_옮겨_적기.md) |
+| FB-019 | PR #1 비교에서 찾은 문구 정정 (생존의 문제, 절반) | core (style, advisor, dialogue, youtube-scripter), advisor | 2026-12-24 | persona_core.md 4절, advisor SKILL.md | [FB-019](./completed/FB-019_PR1_비교_문구_정정.md) |
 
 ---
 
@@ -77,4 +78,5 @@ feedback/
   - 인플레이션 수렴: 유지
   직접 판독으로는 S가 6~7/9 → 3~5/9로, 줄어든 폭이 블라인드 판정보다 작다. advisor에서는 결론 명제('친구가 아니라 함께 있던 세계를 잃었다')가 2/2로 그대로였다.
 - **FB-013 → FB-018**: FB-013~017을 합친 실행에서, FB-013이 persona_core 6절에 넣은 조언 문장이 대화 첫머리에 그대로 옮겨졌다(5/5 → 0/3). 본인이 실제로 한 말이라도 규칙으로 적으면 상투구가 된다. 합친 결과는 따로 실행해 본다.
+- **FB-013 → FB-019**: FB-013이 코어 2절을 고칠 때, 그 절을 근거로 드는 advisor SKILL.md의 문장을 놓쳤다. 코어를 고치면 그 절을 가리키는 문장도 찾아본다.
 - **후속 과제**: 친구 글의 '그 친구 앞의 나를 잃는다' 결론은 FB-012에서 다뤘다(style 친구 0/4). 친구 글의 인연·씨앗 착지가 기준·후보 모두 2/4로 남았다(FB-008 수정 후 출력에도 있었다). 옮겨 보기 시험은 실행마다 같은 틀이 되풀이되는 것은 잡지 못한다. 반복되면 별도 후보로 다룬다. dialogue 26단 2회차에 칸트가 등장했으나, FB-009 비교에서 기준 빈도가 1/5로 낮아 점검 추가는 기각했다(실사용에서 반복되면 표본을 늘려 재검토). youtube 현실 연결의 엘리베이터 소리(누적 4회)는 FB-011에서 다뤘다(16편 중 0회).
