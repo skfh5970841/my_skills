@@ -47,6 +47,11 @@ feedback/
 | FB-010 | youtube-scripter 7막 뼈대 고정 | core (youtube-scripter) | 2026-12-17 | template_youtube.md 전체 대본 출력 형식 | [FB-010](./completed/FB-010_youtube_7막_고정.md) |
 | FB-011 | youtube 현실 연결 상투구 (엘리베이터 소리) | chaesajang-style-youtube-scripter | 2026-12-17 | SKILL.md 완성 점검 6번 | [FB-011](./completed/FB-011_youtube_현실연결_상투구.md) |
 | FB-012 | 친구 글 결론 반복 ('그 친구 앞의 나를 잃는다') | chaesajang-style, advisor | 2026-12-18 | SKILL.md 완성 점검 4번, mode_write.md 점검 4번 | [FB-012](./completed/FB-012_친구_결론_반복.md) |
+| FB-013 | 자아의 이력과 신념을 본인 발언에 맞추기 | core (style, advisor, dialogue, youtube-scripter) | 2026-12-24 | persona_core.md 2~7·9절 | [FB-013](./completed/FB-013_자아_이력과_신념_교정.md) |
+| FB-014 | 설명하는 글의 위트 | core, style, advisor | 2026-12-24 | reference_core.md 위트, 완성 점검 9번 | [FB-014](./completed/FB-014_설명글의_위트.md) |
+| FB-015 | 유튜브 답 먼저 말하기 (기각, 기존 유지) | youtube-scripter | 2026-12-24 | 변경 없음 | [FB-015](./completed/FB-015_youtube_답_먼저_기각.md) |
+| FB-016 | 글쓰기 선생님 진정성·퇴고 (변경 없음) | write-teacher | 2026-12-24 | 변경 없음 | [FB-016](./completed/FB-016_write-teacher_변경_없음.md) |
+| FB-017 | 자막을 근거로 쓰는 절차 | family-optimizer | 2026-12-24 | references/transcript-evidence.md | [FB-017](./completed/FB-017_optimizer_자막_근거_절차.md) |
 
 ---
 
